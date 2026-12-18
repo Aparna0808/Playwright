@@ -1,0 +1,15 @@
+user: "${LT_USERNAME}"
+accessKey: "${LT_ACCESS_KEY}"
+build: "Playwright TestMu AI Build"
+name: "Playwright test suite"
+framework: playwright
+video: true
+console: true
+network: true
+commandLog: true
+parallelsPerPlatform: 1
+
+platforms:
+  - platform: "Windows 11"
+    browserName: "chrome"
+    browserVersion: "latest"
