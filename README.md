@@ -13,11 +13,13 @@ Do not commit either credential. [`lambdatest.yml`](./lambdatest.yml) reads them
 
 ## Run on TestMu AI
 
-Run the cloud suite with:
+Run all three spec files on the configured Windows 11 / Chrome platform with:
 
 ```powershell
 npm run test:cloud
 ```
+
+The run should create one TestMu AI session per spec file.
 
 If the project path contains spaces on Windows, map the project to an unused drive letter first because the SDK's generated Playwright config does not handle spaces in paths:
 
